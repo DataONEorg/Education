@@ -31,3 +31,9 @@ Choose the right data type and precision for data in each column. As examples: (
 ## Description Rationale
 
 Strict data typing provides quality control and enables extended analytical procedures such as date calculations and quality assurance procedures.
+
+## Example: check the effect of rounding coordinates
+
+Keep the recorded coordinates when a map or export needs a rounded copy. Count distinct latitude–longitude pairs before and after rounding both columns. Where the source provides a stable record identifier, use it to keep each observation associated with its original row.
+
+The [Dublin cycle-parking example](https://spreadsheettoapp.ai/case-studies/dublin-cycle-parking#check-coordinate-rounding) includes the source CSV and a Python script that tests three levels of precision. In this snapshot, rounding to six, five, and four decimal places gives 1,005, 1,004, and 990 distinct coordinate pairs respectively. At Manor Place, five decimal places makes two recorded coordinate pairs appear as one across three rows. Check those rows against the original values before combining records.
